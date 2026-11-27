@@ -1,0 +1,11 @@
+# Dependências do app de webcam (alerta_sonolencia.py) e do notebook.
+# Dica: depois de rodar tudo funcionando, rode `pip freeze` e fixe as versões
+# exatas aqui (reprodutibilidade). O modelo foi salvo com Keras 3.13.2.
+tensorflow
+keras>=3.0
+opencv-python
+mediapipe
+numpy
+matplotlib
+scikit-learn
+pillow
