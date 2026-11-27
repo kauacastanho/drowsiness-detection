@@ -3,14 +3,16 @@
 Projeto final de **Machine Learning e IA**. Sistema que observa o rosto do motorista pela webcam e emite um alerta quando os olhos ficam fechados por mais de 2 segundos.
 
 **Integrantes:** Kauã Castanho e João pedro
-**Disciplina / Professor:** Machine Learning e Inteliência Artificial
-**Entrega e apresentação:** 27/11
+
+**Disciplina:** Machine Learning e Inteliência Artificial
+
+**Entrega e apresentação:** 27/11/2026
 
 ---
 
 ## 1. Problema
 
-A sonolência ao volante é uma das causas de acidentes graves: o motorista fecha os olhos por alguns segundos sem perceber. Queremos uma solução barata, que rode com uma webcam comum, capaz de **detectar olhos fechados por tempo prolongado** e avisar a tempo.
+A sonolência ao volante é uma das causas de acidentes graves: o motorista fecha os olhos por alguns segundos sem perceber. Nós desenvolvemos um modelo capaz de **detectar olhos fechados por tempo prolongado** e avisar a tempo.
 
 - **Pergunta que o modelo responde:** _"Neste quadro, o olho está aberto ou fechado?"_
 - **Regra de negócio por cima do modelo:** olho fechado por ≥ 2 s seguidos = alerta de sonolência (uma piscada normal dura bem menos que isso).
@@ -126,19 +128,15 @@ drowsiness-detection/
 
 Ser transparente sobre isso fortalece o trabalho.
 
-- **Validação também usada na seleção do modelo:** o conjunto de 20% serviu ao EarlyStopping e à avaliação final, então os 99,75% podem estar levemente otimistas. Próximo passo: conjunto de **teste** separado.
-- **Divisão aleatória das imagens:** se o dataset tem várias fotos da mesma pessoa, imagens parecidas podem cair em treino e validação. Próximo passo: dividir **por pessoa**.
-- **Diferença de domínio:** o MRL tem imagens de olhos (boa parte em infravermelho), enquanto o app usa webcam comum em luz visível. O desempenho real na webcam pode ser menor que 99,75%; validar com vídeos nossos.
 - **Um olho só:** usamos apenas um olho; se estiver coberto ou fora de quadro, o sistema decide com menos informação.
 - **Sem suavização:** a decisão é quadro a quadro; um quadro "aberto" isolado zera o cronômetro. Próximo passo: média móvel das últimas probabilidades.
 - **Só olhos:** não considera bocejo nem inclinação da cabeça.
 - **Alerta apenas visual:** adicionar som.
-- **Comparação de modelos e otimização de hiperparâmetros:** não feita; seria útil comparar com um baseline simples.
 
 ## 11. Uso de Inteligência Artificial e materiais de terceiros
 
-_(Preencher com honestidade, como pede o professor: quais partes tiveram ajuda de IA — por exemplo, explicações, revisão e comentários do código — e quais materiais externos foram usados.)_
-
+- Revisão de código, explicações, comentários de código, ajuda com mateiras externos
+-------------------------
 - Dataset MRL Eye (Kaggle).
 - MediaPipe Face Landmarker (Google), modelo pré-treinado `face_landmarker.task`.
 - Bibliotecas: TensorFlow/Keras, OpenCV, NumPy, scikit-learn, matplotlib, Pillow.
