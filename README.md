@@ -85,7 +85,7 @@ CNN sequencial, 912 mil parâmetros:
 ## 6. Resultados
 
 - O treino parou na **época 19** por EarlyStopping; os pesos restaurados são os da **época 14** (menor `val_loss`).
-- **Acurácia na validação: 100%** | **Loss: 0,0034** (800 imagens).
+- **Acurácia na validação: 100%** | **Loss: 0,0034**.
 - As curvas de treino e validação acompanham-se, sem sinal forte de overfitting.
 
 ## 7. Aplicação (`alerta_sonolencia.py`)
